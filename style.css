@@ -1,0 +1,12 @@
+#page {
+  box-sizing: border-box;
+  background-color: aliceblue;
+  margin: 80px;
+  padding: 40px;
+  border-radius: 24px;
+  width: 1120px;
+}
+
+body {
+  background-color: aquamarine;
+}
