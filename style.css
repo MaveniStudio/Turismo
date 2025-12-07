@@ -26,10 +26,9 @@ img {
 }
 
 main {
+  border-radius: 5px;
   background-color: aquamarine;
-  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
   font-size: 18px;
-  line-height: 1.6;
   padding: 64px;
 }
 
@@ -55,8 +54,7 @@ h2 {
   font-size: 14px;
   font-weight: bold;
   padding: 4px 8px;
-  border-radius: 12px;
-  margin-top: 8px;
+  margin-top: 1px;
 }
 
 .familia {
@@ -94,6 +92,7 @@ footer {
 
 .textoF {
   text-align: center;
+  font-size: 15px;
 }
 
 .Fortaleza-D1 {
